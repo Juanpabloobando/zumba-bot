@@ -22,7 +22,7 @@ async function sendMessage() {
   input.value = "";
 
   try {
-    const response = await fetch("https://zumba-bot.onrender.com", {
+    const response = await fetch("https://zumba-bot-backend.onrender.com/chat", {
       method: "POST",
       headers: {
         "Content-Type": "application/json"
