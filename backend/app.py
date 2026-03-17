@@ -26,22 +26,22 @@ def chat(message: Message):
 
     if "hola" in text or "buenas" in text or "hey" in text:
         return {
-            "reply": "¡Hola! 💃 Bienvenido a Urban. Puedes preguntarme por horarios, precios, ubicación o clases."
+            "reply": "¡Hola! 💃 Bienvenido a Urban. Puedes preguntarme por horarios, precios, ubicación, ropa recomendada o si quieres hablar con el profesor."
         }
 
     if "horario" in text or "horarios" in text:
         return {
-            "reply": "🕒 Horarios disponibles:\nLunes, miércoles y viernes a las 7:00 p. m.\nSábados a las 9:00 a. m."
+            "reply": "🕒 Horarios disponibles:\nLunes, miércoles y viernes a las 7:00 p. m.\nSábados a las 7:00 p. m."
         }
 
     if "precio" in text or "precios" in text or "cuánto vale" in text or "cuanto vale" in text:
         return {
-            "reply": "💰 Precios:\nClase individual: $10.000\nPaquete mensual: $80.000"
+            "reply": "💰 Precios:\nClase individual: $30.000\nPaquete mensual: $180.000"
         }
 
     if "ubicacion" in text or "ubicación" in text or "direccion" in text or "dirección" in text:
         return {
-            "reply": "📍 Estamos ubicados en Medellín. Luego podemos reemplazar este texto por la dirección exacta."
+            "reply": "📍 Estamos ubicados en Medellín. Luego ponemos el resto jajaja."
         }
 
     if "principiante" in text or "nunca he ido" in text or "puedo empezar" in text:
@@ -60,5 +60,5 @@ def chat(message: Message):
         }
 
     return {
-        "reply": "Soy el asistente de Urban Zumba 💃. Puedes preguntarme por horarios, precios, ubicación, ropa recomendada o si la clase es para principiantes."
+        "reply": "¡Hola! 💃 Bienvenido a Urban. Puedes preguntarme por horarios, precios, ubicación, ropa recomendada o si quieres hablar con el profesor."
     }
