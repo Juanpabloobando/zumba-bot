@@ -56,7 +56,7 @@ def chat(message: Message):
 
     if "profe" in text or "profesor" in text or "hablar con el profesor" in text:
         return {
-            "reply": "📲 Claro. Más adelante podemos conectar este botón directamente al WhatsApp del profesor."
+            "reply": "📲 Claro. En unos momentos el profesor Gil hablara direcamente con usted"
         }
 
     return {
